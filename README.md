@@ -20,7 +20,7 @@
 
 ### Featured projects:
 
-1. **[ResearchPigeon](https://researchpigeon.com)** — Personalised daily arXiv digest with feedback-driven ranking and LLM summaries (RecSys)
+1. **[ResearchPigeon](https://researchpigeon.com)** — Personalised daily arXiv digest with feedback-driven ranking and LLM-generated summaries (RecSys)
 2. **[HeadCount](https://github.com/chmcbs/HeadCount)** — Counting wheat heads in field images with semantic segmentation and a distance transform (computer vision)
 3. **[chinese-noun-embeddings](https://github.com/chmcbs/chinese-noun-embeddings)** — How the encoder transformers BERT and RoBERTa organise Chinese nouns (interpretability)
 4. **[Bolongo](https://github.com/chmcbs/Bolongo)** — Chatbot for Old School RuneScape using intent classification and template-based responses (NLP)
